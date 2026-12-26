@@ -1,8 +1,14 @@
+<div align="right">
+
+**[📖 Wiki](Wiki/Home.md)**
+
+</div>
+
 # HyprCandy+
 
-Connect: [Discord Server]([https://bit.ly/Candy-Discord-Server](https://discord.gg/6rjN8DfyDn)) / [Reddit](https://www.reddit.com/u/I-miruka/s/TOeCgRpby6) / [YouTube channel](https://youtube.com/@i.miruka?si=_kfocBTJ0ROm4JCD)
+Connect: [Discord Server](https://discord.gg/6rjN8DfyDn) / [Reddit](https://www.reddit.com/u/I-miruka/s/TOeCgRpby6) / [YouTube channel](https://youtube.com/@i.miruka?si=_kfocBTJ0ROm4JCD)
 
-[🍬 Features](#hyprCandy-features) [🍬 Installation](#installation) [🍬 Screenshots](#screenshots)
+[🍬 Features](#hyprcandy-features) [🍬 Installation](#installation) [🍬 Screenshots](#screenshots) [📖 Wiki](Wiki/Home.md)
 
 [HyprCandy+](hypr-c-plus.vercel.app) is a stylish and functional Hyprland configuration cohesively themed through [matugen](https://github.com/InioX/matugen.git), [wallust](https://codeberg.org/explosion-mental/wallust.git) and [pywal](https://github.com/eylles/pywal16.git) with extra quality of life features.
 
@@ -49,16 +55,38 @@ Connect: [Discord Server]([https://bit.ly/Candy-Discord-Server](https://discord.
 
 ## Installation
 
-I recommend running the HyprCandyPlus installer from Hyprland but it will also work from other DEs or the TTY. Install an AUR helper like paru or yay.
+Download the latest **HyprCandy+** ISO image directly from the mirror (`dl.hyprcandy.dpdns.org`):
 
-Needed packages via your AUR helper e.g paru or yay: `git` · `hyprland` · `kitty` · `hyprcandy-install`
+### Download via CLI (`curl`)
+
+```bash
+# Download the latest ISO and checksum files
+curl -fLO https://dl.hyprcandy.dpdns.org/cachyos-hyprcandy-latest.iso
+curl -fLO https://dl.hyprcandy.dpdns.org/cachyos-hyprcandy-latest.iso.sha256
+
+# Optional: SHA1 checksum & package list
+curl -fLO https://dl.hyprcandy.dpdns.org/cachyos-hyprcandy-latest.iso.sha1
+curl -fLO https://dl.hyprcandy.dpdns.org/cachyos-hyprcandy-latest.pkgs.txt
 ```
-$AUR_HELPER -S git hyprland hyprcandy-install kitty
+
+### Verify Checksum
+
+```bash
+sha256sum -c cachyos-hyprcandy-latest.iso.sha256
+# Optional (if downloaded):
+sha1sum -c cachyos-hyprcandy-latest.iso.sha1
 ```
-Start a Hyprland session and launch kitty with SUPER + Q then run
-```
-hc-install
-```
+
+### Direct Links
+
+| File | Link |
+|---|---|
+| **ISO Image** | [cachyos-hyprcandy-latest.iso](https://dl.hyprcandy.dpdns.org/cachyos-hyprcandy-latest.iso) |
+| **SHA256 Checksum** | [cachyos-hyprcandy-latest.iso.sha256](https://dl.hyprcandy.dpdns.org/cachyos-hyprcandy-latest.iso.sha256) |
+| **SHA1 Checksum** | [cachyos-hyprcandy-latest.iso.sha1](https://dl.hyprcandy.dpdns.org/cachyos-hyprcandy-latest.iso.sha1) |
+| **Package List** | [cachyos-hyprcandy-latest.pkgs.txt](https://dl.hyprcandy.dpdns.org/cachyos-hyprcandy-latest.pkgs.txt) |
+
+Flash the ISO to a USB drive (e.g., Ventoy, Fedora Media Writer, or `dd`), boot from it, and run the installer. For a full walkthrough of the desktop, shortcuts, and settings, see the **[HyprCandy+ Wiki](Wiki/Home.md)**.
 
 
 ---
