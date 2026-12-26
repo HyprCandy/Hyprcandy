@@ -24,7 +24,7 @@ Grouped into **8 sub-tabs**: `Info` | `Hotspot` | `SSH` | `Input` | `Hypridle` |
 - **Hypridle Sleep & Lock Timers** (Screen Dimming, Screen Lock, and sleep durations in seconds).
 
 ### `GitHub`
-- Connect your GitHub account (via browser login) and manage global Git preferences (`User Profile`, `Git Preferences`, and `Configuration File`).
+- Connect or switch GitHub accounts (via browser login) — automatically keeps global `~/.gitconfig` `[user]` name and email synced to the active `gh` account — and manage **Git Preferences** and **Configuration File** preview.
 
 ### `V.Machine`
 - Status check for **`virt-manager`**, **`libvirtd`**, **`libvirt group`**, and **`KVM`**, with **`Open virt-manager`** and **`Re-check`** buttons.
