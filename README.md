@@ -4,19 +4,19 @@
 
 </div>
 
-# HyprCandy+
+# HyprCandy
 
 Connect: [Discord Server](https://discord.gg/6rjN8DfyDn) / [Reddit](https://www.reddit.com/u/I-miruka/s/TOeCgRpby6) / [YouTube channel](https://youtube.com/@i.miruka?si=_kfocBTJ0ROm4JCD)
 
 [🍬 Features](#hyprcandy-features) [🍬 Installation](#installation) [🍬 Screenshots](#screenshots) [📖 Wiki](Wiki/Home.md)
 
-[HyprCandy+](hypr-c-plus.vercel.app) is a stylish and functional Hyprland configuration cohesively themed through [matugen](https://github.com/InioX/matugen.git), [wallust](https://codeberg.org/explosion-mental/wallust.git) and [pywal](https://github.com/eylles/pywal16.git) with extra quality of life features.
+[HyprCandy](hyprcandy.vercel.app) is a stylish and functional Hyprland configuration cohesively themed through [matugen](https://github.com/InioX/matugen.git), [wallust](https://codeberg.org/explosion-mental/wallust.git) and [pywal](https://github.com/eylles/pywal16.git) with extra quality of life features.
 
 ---
 
 ## HyprCandy Features
 
-| Feature | 🍬 HyprCandy+ |
+| Feature | 🍬 HyprCandy |
 |---|:---:|
 | **System-wide theming** | Matugen+ Pywal + Wallust✅ |
 | **Bar** | HyprCandy-bar with modular auto-hide in tri-island mode plus extensive configuation options |
@@ -35,7 +35,7 @@ Connect: [Discord Server](https://discord.gg/6rjN8DfyDn) / [Reddit](https://www.
 | **Wallpaper picker** | Wallhaven + Bing integration✅ |
 | **DE-Updates** | Authorized backend update - preserves user settings |
 
-### 🍬 HyprCandy+ highlights
+### 🍬 HyprCandy highlights
 <!-- 
 - **Advanced bars, panels & widgets** — richer panes launched from the advanced bar. 
 -->
@@ -55,7 +55,7 @@ Connect: [Discord Server](https://discord.gg/6rjN8DfyDn) / [Reddit](https://www.
 
 ## Installation
 
-Download the latest **HyprCandy+** ISO image directly from the mirror (`dl.hyprcandy.dpdns.org`):
+Download the latest **HyprCandy** ISO image directly from the mirror (`dl.hyprcandy.dpdns.org`):
 
 ### Download via CLI (`curl`)
 
@@ -86,13 +86,13 @@ sha1sum -c cachyos-hyprcandy-latest.iso.sha1
 | **SHA1 Checksum** | [cachyos-hyprcandy-latest.iso.sha1](https://dl.hyprcandy.dpdns.org/cachyos-hyprcandy-latest.iso.sha1) |
 | **Package List** | [cachyos-hyprcandy-latest.pkgs.txt](https://dl.hyprcandy.dpdns.org/cachyos-hyprcandy-latest.pkgs.txt) |
 
-Flash the ISO to a USB drive (e.g., Ventoy, Fedora Media Writer, or `dd`), boot from it, and run the installer. For a full walkthrough of the desktop, shortcuts, and settings, see the **[HyprCandy+ Wiki](Wiki/Home.md)**.
+Flash the ISO to a USB drive (e.g., Ventoy, Fedora Media Writer, or `dd`), boot from it, and run the installer. For a full walkthrough of the desktop, shortcuts, and settings, see the **[HyprCandy Wiki](Wiki/Home.md)**.
 
 
 ---
 
 ## Screenshots
-***HyprCandy+ Latest***
+***HyprCandy Latest***
 <table>
   <tr>
     <th>SearXNG powered web-search</th>
