@@ -104,7 +104,7 @@ Flash the ISO to a USB drive (e.g., Ventoy, Fedora Media Writer, or `dd`), boot 
   </tr>
   <tr>
     <th>Synched SDDM HC greeter</th>
-    <th>Control-Center</th>
+    <th>Control-Center: GitHub accounts, SSH, VPN and more</th>
   </tr>
   <tr>
     <td><img width="638" alt="image" src="https://github.com/user-attachments/assets/3591abc0-906b-4a54-a98e-68c7ba0d3446" /></td>
