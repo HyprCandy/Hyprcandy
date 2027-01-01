@@ -99,8 +99,8 @@ Flash the ISO to a USB drive (e.g., Ventoy, Fedora Media Writer, or `dd`), boot 
     <th>HyprCandy workspace</th>
   </tr>
   <tr>
-    <td><img width="683"  alt="image" src="https://github.com/user-attachments/assets/2c4be4e9-c38d-4e8a-999a-1e0c2e91ae63" /></td>
-    <td><img width="683" alt="image" src="https://github.com/user-attachments/assets/eadf5157-bd68-4a78-82ce-fecb729128a6" /></td>
+    <td><img width="683" alt="image" src="https://github.com/user-attachments/assets/0b8bef88-1b04-4329-b022-bb75f03a4c0f" /></td>
+    <td><img width="683" alt="image" src="https://github.com/user-attachments/assets/eed8e257-5ec8-4701-8130-d27ac34daf8b" /></td>
   </tr>
   <tr>
     <th>Stylish advanced widgets and panel</th>
@@ -116,7 +116,7 @@ Flash the ISO to a USB drive (e.g., Ventoy, Fedora Media Writer, or `dd`), boot 
   </tr>
   <tr>
     <td><img width="638" alt="image" src="https://github.com/user-attachments/assets/3591abc0-906b-4a54-a98e-68c7ba0d3446" /></td>
-    <td><img width="638" alt="image" src="https://github.com/user-attachments/assets/51336cea-eef3-4474-9e83-e7c86c0771b8" /></td>
+    <td><img width="638" alt="image" src="https://github.com/user-attachments/assets/c31ce18f-2f55-4c47-b2cb-34bb14930601" /></td>
   </tr>
   <tr>
     <th>Walpaper picker</th>
