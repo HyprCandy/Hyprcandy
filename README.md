@@ -103,20 +103,20 @@ Flash the ISO to a USB drive (e.g., Ventoy, Fedora Media Writer, or `dd`), boot 
     <td><img width="683" alt="image" src="https://github.com/user-attachments/assets/eed8e257-5ec8-4701-8130-d27ac34daf8b" /></td>
   </tr>
   <tr>
-    <th>Stylish advanced widgets and panel</th>
-    <th>HC+ lock-screen</th>
-  </tr>
-  <tr>
-    <td><img width="683" alt="image" src="https://github.com/user-attachments/assets/7cd1d302-ff9d-4fbf-b894-c2369ef0aafb" /></td>
-    <td><img width="683" alt="image" src="https://github.com/user-attachments/assets/59286717-1984-4067-9487-93d79525cb5d" /></td>
-  </tr>
-  <tr>
     <th>Synched SDDM HC greeter</th>
     <th>Control-Center</th>
   </tr>
   <tr>
     <td><img width="638" alt="image" src="https://github.com/user-attachments/assets/3591abc0-906b-4a54-a98e-68c7ba0d3446" /></td>
     <td><img width="638" alt="image" src="https://github.com/user-attachments/assets/c31ce18f-2f55-4c47-b2cb-34bb14930601" /></td>
+  </tr>
+  <tr>
+    <th>Window controls bar | Clean shell</th>
+    <th>HC+ lock-screen</th>
+  </tr>
+  <tr>
+    <td><img width="683" alt="image" src="https://github.com/user-attachments/assets/3153e057-d3e7-4c5c-8844-ffa4e87d0a68" /></td>
+    <td><img width="683" alt="image" src="https://github.com/user-attachments/assets/59286717-1984-4067-9487-93d79525cb5d" /></td>
   </tr>
   <tr>
     <th>Walpaper picker</th>
